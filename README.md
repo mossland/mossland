@@ -34,9 +34,9 @@ This README renders on: https://github.com/mossland (profile)
 
 ---
 
-## 🧭 Official Accounts
+## 🧭 Official GitHub Presence
 
-This is the **official Mossland portal on GitHub** — disclosures, the Moss Coin (MOC) contract, and the project index. These are our only official accounts; always reach our repositories through the links below and beware of impersonators.
+This is the **official Mossland portal on GitHub** — disclosures, the Moss Coin (MOC) contract, and the project index. Use the GitHub accounts and repositories linked from this profile as the canonical entry points for Mossland; always reach our repositories through the links below and beware of impersonators.
 
 | Looking for… | Go to |
 |---|---|
