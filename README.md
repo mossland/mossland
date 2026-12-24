@@ -40,7 +40,7 @@ This is the **official Mossland portal on GitHub** — disclosures, the Moss Coi
 
 | Looking for… | Go to |
 |---|---|
-| 🌐 Open-source repos and builder resources | **[MosslandOpenDevs](https://github.com/MosslandOpenDevs)** |
+| 🌐 Public repositories and builder resources | **[MosslandOpenDevs](https://github.com/MosslandOpenDevs)** |
 | 🛡️ Core infrastructure and production services | **[MosslandCore](https://github.com/MosslandCore)** (private) |
 | 📜 Project disclosures and public materials | **[Disclosure-and-Materials](https://github.com/mossland/Disclosure-and-Materials)** |
 
@@ -63,7 +63,7 @@ The current official token is the **2025 ERC-20 contract on Ethereum Mainnet**.
 - 📜 **Disclosures** — **[Disclosure-and-Materials](https://github.com/mossland/Disclosure-and-Materials)** — Official disclosures and technical materials.
 - 🗂️ **Projects** — **[Projects](https://github.com/mossland/Projects)** — Project directory and service status.
 
-> Looking for open-source code — orchestration, AI media, governance, MCP? → **[MosslandOpenDevs](https://github.com/MosslandOpenDevs)**
+> Looking for public repositories — orchestration, AI media, governance, MCP? → **[MosslandOpenDevs](https://github.com/MosslandOpenDevs)**
 
 ---
 
