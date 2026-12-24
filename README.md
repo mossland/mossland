@@ -15,19 +15,19 @@ This README renders on: https://github.com/mossland (profile)
   </p>
   <p>
     <a href="https://moss.land">
-      <img src="https://img.shields.io/badge/Website-moss.land-2563eb?style=flat" alt="Website">
+      <img src="https://img.shields.io/badge/Website-moss.land-2563eb?style=flat" alt="Website: moss.land">
     </a>
     <a href="https://medium.com/mossland-blog">
-      <img src="https://img.shields.io/badge/Blog-Medium-12100E?style=flat&logo=medium" alt="Medium Blog">
+      <img src="https://img.shields.io/badge/Blog-Medium-12100E?style=flat&logo=medium" alt="Blog: Medium">
     </a>
     <a href="https://disclosure.moss.land">
-      <img src="https://img.shields.io/badge/Disclosures-disclosure.moss.land-3366FF?style=flat" alt="Disclosures">
+      <img src="https://img.shields.io/badge/Disclosures-disclosure.moss.land-3366FF?style=flat" alt="Disclosures: disclosure.moss.land">
     </a>
     <a href="https://x.com/themossland">
-      <img src="https://img.shields.io/badge/X-%40themossland-000000?style=flat" alt="X">
+      <img src="https://img.shields.io/badge/X-%40themossland-000000?style=flat" alt="X: @themossland">
     </a>
     <a href="mailto:contact@moss.land">
-      <img src="https://img.shields.io/badge/Contact-contact%40moss.land-D14836?style=flat&logo=gmail" alt="Email">
+      <img src="https://img.shields.io/badge/Contact-contact%40moss.land-D14836?style=flat&logo=gmail&logoColor=white" alt="Contact: contact@moss.land">
     </a>
   </p>
 </div>
