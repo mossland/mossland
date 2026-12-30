@@ -75,5 +75,6 @@ Email: **[contact@moss.land](mailto:contact@moss.land)**
 ---
 
 <div align="center">
+  <sub>Authoring: <strong>AI-assisted · human-reviewed</strong> (December 2026 profile edits) · <a href="https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md">AI-Generated Content Labelling Policy v1.0</a></sub><br>
   <sub>© MOSSLAND LTD. · Singapore</sub>
 </div>
